@@ -2,11 +2,12 @@ plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("com.google.devtools.ksp") version "1.9.20-1.0.14"
+    id("com.google.gms.google-services")
 }
 
 android {
     namespace = "com.example.bloom"
-    compileSdk = 36
+    compileSdk = 34
 
     buildFeatures {
         viewBinding = true
@@ -14,7 +15,7 @@ android {
     defaultConfig {
         applicationId = "com.example.bloom"
         minSdk = 24
-        targetSdk = 36
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
 
