@@ -1,0 +1,22 @@
+# Android Studio / IntelliJ
+.idea/
+.gradle/
+build/
+local.properties
+
+# Logs and temp files
+*.log
+*.iml
+*.apk
+*.aab
+.DS_Store
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore (si tu signes ton app)
+*.jks
+*.keystore
+

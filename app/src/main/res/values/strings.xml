@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">🌿 Bloom</string>
+
+    <!-- Authentification -->
+    <string name="sign_in">Se connecter</string>
+    <string name="sign_up">S\'inscrire</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="sign_in_with_google">Continuer avec Google</string>
+    <string name="already_have_account">Déjà un compte?</string>
+    <string name="dont_have_account">Pas encore de compte?</string>
+    <string name="switch_to_sign_up">Créer un compte</string>
+    <string name="switch_to_sign_in">Se connecter</string>
+
+    <!-- Journal -->
+    <string name="my_journal">Mon Journal</string>
+    <string name="no_discoveries">Aucune découverte pour le moment</string>
+    <string name="tap_to_discover">Appuyez sur + pour identifier une plante</string>
+
+    <!-- Capture -->
+    <string name="new_discovery">Nouvelle Découverte</string>
+    <string name="capture_photo">Prendre une Photo</string>
+    <string name="select_from_gallery">Choisir une Image</string>
+    <string name="analyzing">Analyse en cours…</string>
+    <string name="please_wait">L\'IA identifie votre découverte</string>
+
+    <!-- Détails -->
+    <string name="discovery_details">Détails de la Découverte</string>
+    <string name="delete_entry">Supprimer</string>
+    <string name="confirm_delete">Êtes-vous sûr de vouloir supprimer cette découverte?</string>
+    <string name="yes">Oui</string>
+    <string name="cancel">Annuler</string>
+
+    <!-- Messages -->
+    <string name="error_occurred">Une erreur s\'est produite</string>
+    <string name="saved_successfully">Découverte enregistrée!</string>
+    <string name="deleted_successfully">Découverte supprimée</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_required">Permission caméra requise</string>
+    <string name="storage_permission_required">Permission stockage requise</string>
+</resources>
